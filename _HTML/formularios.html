@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários | NexaTech</title>
+    <link rel="stylesheet" href="../_CSS/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>NexaTech Consultoria em TI</h1>
+        <p>Tecnologia que conecta, protege e transforma.</p>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="#solicitacao">Solicitar serviço</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Entre em contato com a NexaTech</h2>
+            <p> Preencha um dos formulários abaixo para solicitar atendimento ou enviar uma mensagem para nossa equipe.
+            </p>
+        </section>
+        <section id="solicitacao">
+            <h2>Solicitação de serviço</h2>
+            <form action="#" method="get">
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+                <label for="empresa">Empresa:</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nome da empresa">
+                <label for="servico">Tipo de serviço:</label>
+                <select id="servico" name="servico" required>
+                    <option value="">Selecione uma opção</option>
+                    <option value="suporte">Suporte</option>
+                    <option value="redes">Instalação e manutenção</option>
+                    <option value="consultoria">Consultoria em TI</option>
+                </select>
+                <label for="descricao">Descreva sua necessidade:</label>
+                <textarea id="descricao" name="descricao" rows="5" placeholder="Explique como podemos ajudar..." required></textarea>
+                <button type="submit">Enviar solicitação</button>
+            </form>
+        </section>
+        <section id="contato">
+            <h2>Envie uma mensagem</h2>
+            <form action="#" method="get">
+                <label for="nome-contato">Nome:</label>
+                <input type="text" id="nome-contato" name="nome-contato" placeholder="Digite seu nome" required>
+                <label for="email-contato">E-mail:</label>
+                <input type="email" id="email-contato" name="email-contato" placeholder="Digite seu e-mail" required>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+                <button type="submit">Enviar mensagem</button>
+            </form>
+        </section>
+        <p class="voltar">
+            <a href="index.html">Voltar para a página inicial</a>
+        </p>
+    </main>
+    <footer>
+        <p>NexaTech Consultoria em TI</p>
+        <p>Atendimento especializado</p>
+    </footer>
+</body>
+</html>
